@@ -1,0 +1,137 @@
+[
+    {
+        "name": "VIVA",
+        "topic": "Visual Analytics",
+        "build": true,
+        "survey": false,
+        "talk": true,
+        "informed": [],
+        "status": "done"
+    },
+    {
+        "name": "Literacy Review",
+        "topic": "Visualization Literacy",
+        "build": false,
+        "survey": true,
+        "talk": false,
+        "informed": ["Literacy Critique"],
+        "status": "done"
+    },
+    {
+        "name": "DeLVE",
+        "topic": "Museums",
+        "build": true,
+        "survey": false,
+        "talk": true,
+        "informed": ["Design Space", "Fingerprints", "Engagement Review"],
+        "status": "done"
+    },
+    {
+        "name": "Design Space",
+        "topic": "Multiscale",
+        "build": false,
+        "survey": true,
+        "talk": false,
+        "informed": [],
+        "status": "done"
+    },
+    {
+        "name": "Strava Interviews",
+        "topic": "Strava",
+        "build": false,
+        "survey": false,
+        "talk": true,
+        "informed": ["FITVis"],
+        "status": "sub"
+    },
+    {
+        "name": "Personal Reflection",
+        "topic": "Reflection",
+        "build": true,
+        "survey": true,
+        "talk": false,
+        "informed": ["TreeGlyph"],
+        "status": "prog"
+    },
+    {
+        "name": "Literacy Critique",
+        "topic": "Visualization Literacy",
+        "build": false,
+        "survey": true,
+        "talk": false,
+        "informed": [],
+        "status": "done"
+    },
+    {
+        "name": "Fingerprints",
+        "topic": "Museums",
+        "build": true,
+        "survey": false,
+        "talk": true,
+        "informed": ["Book Discovery"],
+        "status": "sub"
+    },
+    {
+        "name": "Engagement Review",
+        "topic": "Engagement",
+        "build": false,
+        "survey": true,
+        "talk": false,
+        "informed": ["Review Analysis"],
+        "status": "sub"
+    },
+    {
+        "name": "Contribution Statements",
+        "topic": "Paper Writing",
+        "build": true,
+        "survey": false,
+        "talk": true,
+        "informed": [],
+        "status": "done"
+    },
+    {
+        "name": "FITVis",
+        "topic": "Strava",
+        "build": true,
+        "survey": false,
+        "talk": true,
+        "informed": ["Authoring Definition"],
+        "status": "sub"
+    },
+    {
+        "name": "Book Discovery",
+        "topic": "Library",
+        "build": true,
+        "survey": false,
+        "talk": true,
+        "informed": [],
+        "status": "prog"
+    },
+    {
+        "name": "TreeGlyph",
+        "topic": "Glyphs",
+        "build": true,
+        "survey": true,
+        "talk": false,
+        "informed": [],
+        "status": "prog"
+    },
+    {
+        "name": "Review Analysis",
+        "topic": "Reviewing",
+        "build": false,
+        "survey": true,
+        "talk": false,
+        "informed": [],
+        "status": "prog"
+    },
+    {
+        "name": "Authoring Definition",
+        "topic": "Authoring",
+        "build": false,
+        "survey": true,
+        "talk": false,
+        "informed": [],
+        "status": "prog"
+    }
+]
